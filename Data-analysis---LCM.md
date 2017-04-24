@@ -1,0 +1,1 @@
+Starting from a base route ex: "https://my-backend.com" append "/data_analysis/users_having_same_symptoms" to access the Data analysis interface
